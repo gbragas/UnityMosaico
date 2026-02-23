@@ -98,7 +98,7 @@ public class ManageMosaicoGame : MonoBehaviour
     {
         criarLocaisMarcados();
         criarPartes();
-        tocadorInicio.instance.PlayAudio(inicioAudio, 1f);
+        tocadorInicio.instance.PlayAudio(inicioAudio, 0.5f);
         // embaralhaPartes();
     }
 

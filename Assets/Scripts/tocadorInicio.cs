@@ -12,12 +12,12 @@ public class tocadorInicio : MonoBehaviour
         instance = this;
     }
 
-    public void PlayAudio(AudioClip audioClip, float volume = 1f)
+    public void PlayAudio(AudioClip audioClip, float volume = 0.5f)
     {
         StartCoroutine(PlayAudioCoroutine(audioClip, volume));
     }
 
-    IEnumerator PlayAudioCoroutine(AudioClip audioClip, float volume = 1f)
+    IEnumerator PlayAudioCoroutine(AudioClip audioClip, float volume = 0.5f)
     {
         AudioSource audioSource = gameObject.AddComponent<AudioSource>();
         audioSource.clip = audioClip;
